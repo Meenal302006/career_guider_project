@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Career Guidance Quiz</h2>
+    <form action="/submit" method="post">
+
+        <!-- Q1 -->
+        <label>1. What subjects do you enjoy the most?</label><br>
+        <input type="radio" name="q1" value="Science & Technology"> Science & Technology<br>
+        <input type="radio" name="q1" value="Arts & Design"> Arts & Design<br>
+        <input type="radio" name="q1" value="Business & Management"> Business & Management<br>
+        <input type="radio" name="q1" value="Social Sciences"> Social Sciences<br>
+
+        <!-- Q2 -->
+        <label>2. Do you prefer working with people or alone?</label><br>
+        <input type="radio" name="q2" value="With People"> With People<br>
+        <input type="radio" name="q2" value="Alone"> Alone<br>
+        <input type="radio" name="q2" value="Both"> Both<br>
+
+        <!-- Q3 -->
+        <label>3. Which activity sounds most fun?</label><br>
+        <input type="radio" name="q3" value="Solving puzzles or coding"> Solving puzzles or coding<br>
+        <input type="radio" name="q3" value="Painting or designing"> Painting or designing<br>
+        <input type="radio" name="q3" value="Planning events or leading teams"> Planning events or leading teams<br>
+        <input type="radio" name="q3" value="Helping people in need"> Helping people in need<br>
+
+        <!-- Q4 -->
+        <label>4. What's your dream work environment?</label><br>
+        <input type="radio" name="q4" value="Tech office or lab"> Tech office or lab<br>
+        <input type="radio" name="q4" value="Creative studio"> Creative studio<br>
+        <input type="radio" name="q4" value="Corporate boardroom"> Corporate boardroom<br>
+        <input type="radio" name="q4" value="Fieldwork or outdoors"> Fieldwork or outdoors<br>
+
+        <!-- Q5 -->
+        <label>5. What kind of challenges do you enjoy?</label><br>
+        <input type="radio" name="q5" value="Logical and analytical problems"> Logical and analytical problems<br>
+        <input type="radio" name="q5" value="Creative challenges"> Creative challenges<br>
+        <input type="radio" name="q5" value="Organizing and planning"> Organizing and planning<br>
+        <input type="radio" name="q5" value="Helping people solve personal issues"> Helping people solve personal issues<br>
+
+        <!-- Q6 -->
+        <label>6. How do you make decisions?</label><br>
+        <input type="radio" name="q6" value="Data and evidence based"> Data and evidence based<br>
+        <input type="radio" name="q6" value="Creative intuition"> Creative intuition<br>
+        <input type="radio" name="q6" value="Consensus with others"> Consensus with others<br>
+        <input type="radio" name="q6" value="Based on personal values"> Based on personal values<br>
+
+        <!-- Q7 -->
+        <label>7. What's your risk tolerance?</label><br>
+        <input type="radio" name="q7" value="High risk taker"> High risk taker<br>
+        <input type="radio" name="q7" value="Moderate risk"> Moderate risk<br>
+        <input type="radio" name="q7" value="Low risk"> Low risk<br>
+
+        <!-- Q8 -->
+        <label>8. Do you like being in leadership positions?</label><br>
+        <input type="radio" name="q8" value="Yes, I enjoy leading"> Yes, I enjoy leading<br>
+        <input type="radio" name="q8" value="Sometimes, depends on situation"> Sometimes, depends on situation<br>
+        <input type="radio" name="q8" value="No, I prefer following"> No, I prefer following<br>
+
+        <!-- Q9 -->
+        <label>9. How interested are you in technology?</label><br>
+        <input type="radio" name="q9" value="Very interested"> Very interested<br>
+        <input type="radio" name="q9" value="Somewhat interested"> Somewhat interested<br>
+        <input type="radio" name="q9" value="Not interested"> Not interested<br>
+
+        <!-- Q10 -->
+        <label>10. How important is helping others in your career?</label><br>
+        <input type="radio" name="q10" value="Very important"> Very important<br>
+        <input type="radio" name="q10" value="Somewhat important"> Somewhat important<br>
+        <input type="radio" name="q10" value="Not important"> Not important<br>
+
+        <button type="submit">Get My Career</button>
+    </form>
+</body>
+</html>

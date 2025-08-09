@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Results</title>
+</head>
+<body>
+    <h2>Your Suggested Career Path: {{ category }}</h2>
+    <ul>
+        {% for career in careers %}
+            <li>{{ career }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Take Quiz Again</a>
+</body>
+</html>
